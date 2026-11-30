@@ -45,3 +45,10 @@ ca-certificate.crt
 yarn.lock
 package-lock.json
 /uploads/
+
+node_modules/
+dist/
+coverage/
+.env
+.env.*
+!.env.example

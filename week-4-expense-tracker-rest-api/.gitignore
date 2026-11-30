@@ -1,0 +1,16 @@
+node_modules/
+dist/
+coverage/
+
+.env
+.env.*
+!.env.example
+
+dev.db
+dev.db-journal
+*.tsbuildinfo
+
+.agents/
+.claude/
+.windsurf/
+skills-lock.json
